@@ -1,0 +1,32 @@
+{
+  "name": "browserpliot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev:extension",
+    "dev:extension": "vite build --watch",
+    "build": "npm run build:extension",
+    "build:extension": "vite build",
+    "create:browserpliot": "node packages/create-browser-pliot/index.mjs",
+    "bridge:start": "node scripts/bridge-server.mjs",
+    "bridge:send": "node scripts/bridge-send.mjs",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "check": "npm run typecheck && npm run build:extension"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.24",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2",
+    "vite": "^5.4.14"
+  }
+}

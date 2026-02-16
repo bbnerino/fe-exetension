@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "BrowserPliot",
+  "version": "0.1.0",
+  "description": "No-install browser tools for frontend development: DOM, screenshot, and network.",
+  "action": {
+    "default_title": "Open BrowserPliot"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["sidePanel", "activeTab", "tabs", "scripting", "debugger"],
+  "host_permissions": ["<all_urls>"],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' http://127.0.0.1:4317 http://localhost:4317"
+  }
+}

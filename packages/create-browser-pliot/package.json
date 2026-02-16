@@ -1,0 +1,14 @@
+{
+  "name": "create-browser-pliot",
+  "version": "0.1.0",
+  "description": "Bootstrap BrowserPliot skills for Codex and agent CLIs",
+  "type": "module",
+  "bin": {
+    "create-browser-pliot": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "templates"
+  ],
+  "license": "MIT"
+}
